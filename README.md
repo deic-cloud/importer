@@ -43,7 +43,3 @@ npm run build
 ```
 
 Requires Node.js 18+ and npm.
-
-## Part of ScienceData
-
-This app is developed for [ScienceData](https://sciencedata.dk), a research data platform for Danish universities. See also the [companion apps](https://github.com/deic-cloud).
